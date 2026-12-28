@@ -8,7 +8,7 @@ Context: PyVISA introduction-2; retain the exact signature, parameter defaults, 
 
 ## Overview
 
-Covers: Resources; Installation; Communicating with your instrument.
+Contents: Resources; Installation; Communicating with your instrument.
 
 ## Resources
 

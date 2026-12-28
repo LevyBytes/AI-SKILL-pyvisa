@@ -8,7 +8,7 @@ Context: PyVISA faq; retain the exact signature, parameter defaults, return/stat
 
 ## Overview
 
-Covers: Frequently asked questions; migration notes for PyVISA < 1.5; miscellaneous questions; NI-VISA Installation.
+Contents: Frequently asked questions; migration notes for PyVISA < 1.5; miscellaneous questions; NI-VISA Installation.
 
 ## Frequently asked questions
 

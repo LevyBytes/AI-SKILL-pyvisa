@@ -8,7 +8,7 @@ Context: PyVISA introduction; retain the exact signature, parameter defaults, re
 
 ## Overview
 
-Covers: User guide; Event handling; PyVISA Shell.
+Contents: User guide; Event handling; PyVISA Shell.
 
 ## User guide
 

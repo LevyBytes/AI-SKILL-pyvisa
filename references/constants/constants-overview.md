@@ -8,7 +8,7 @@ Context: PyVISA PyVISA constants and ResourceManager; retain the exact signature
 
 ## Overview
 
-Covers these areas: Constants module; API; Resource Manager.
+Contents: Constants module; API; Resource Manager.
 
 ## Constants module
 

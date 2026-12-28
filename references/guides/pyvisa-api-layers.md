@@ -8,7 +8,7 @@ Context: PyVISA advanced; retain the exact signature, parameter defaults, return
 
 ## Overview
 
-Covers these areas: Architecture; Continuous integration setup; A frontend for multiple backends; Advanced topics.
+Contents: Architecture; Continuous integration setup; A frontend for multiple backends; Advanced topics.
 
 ## Architecture
 
