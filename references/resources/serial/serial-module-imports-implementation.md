@@ -12,9 +12,6 @@ Implementation excerpt: read with the linked module imports and owning class. Th
 
 This file is part of PyVISA.
 
-:copyright: 2014-2024 by PyVISA Authors, see AUTHORS for more details.
-:license: MIT, see LICENSE for more details.
-
 """
 
 from .. import attributes, constants
