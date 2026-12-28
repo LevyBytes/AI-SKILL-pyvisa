@@ -2,7 +2,7 @@
 
 ![PyVISA agent skill: VISA Resources, Instrument I/O, Backends + APIs](.github/readme-banner.svg)
 
-PyVISA documentation and API reference, structured as 2,472 reference pages for AI coding agents. Scripts will be added as they are developed or contributed.
+PyVISA documentation and API reference, structured as 2,293 reference pages for AI coding agents. Scripts will be added as they are developed or contributed.
 
 ## Scope
 
@@ -12,14 +12,14 @@ This skill covers laboratory instrument control from Python over VISA: the Resou
 
 | Area | Pages | Covers |
 | --- | ---: | --- |
-| [Guides](references/guides/guides-index.md) | 88 | Installing PyVISA and a VISA backend, choosing a backend, discovering and querying instruments, termination and timeouts, ASCII and binary transfers, debugging responses, events, the VISA shell, writing a backend, migrating from older PyVISA versions |
-| [ResourceManager](references/resource-manager/resource-manager-and-resource-information-api-index.md) | 32 | Listing resources and their information, opening and closing resources, the last status |
-| [Resource classes](references/resources/resource-class-apis-api-index.md) | 1,017 | Message-based and register-based resources and the GPIB, USB, serial, TCPIP, VXI, PXI and FireWire instrument, interface, socket, raw and memory classes |
-| [Constants and status codes](references/constants/constants-api-index.md) | 1,127 | Enumerations, attributes by interface, event types, status and error codes |
-| [VISA library](references/visa-library/visa-library-base-low-level-api-index.md) | 199 | The low-level API: sessions and configuration, message I/O, memory and registers, events and bus control |
-| [Backends](references/backends/highlevel-implementation-index.md) | 8 | Implementation excerpts for backend discovery, wrapper resolution and opening the VISA library |
+| [Guides](references/guides/guides-index.md) | 80 | Installing PyVISA and a VISA backend, choosing a backend, discovering and querying instruments, termination and timeouts, ASCII and binary transfers, debugging responses, events, the VISA shell, writing a backend, migrating from older PyVISA versions |
+| [ResourceManager](references/resource-manager/resource-manager-and-resource-information-api-index.md) | 28 | Listing resources and their information, opening and closing resources, the last status |
+| [Resource classes](references/resources/resource-class-apis-api-index.md) | 990 | Message-based and register-based resources and the GPIB, USB, serial, TCPIP, VXI, PXI and FireWire instrument, interface, socket, raw and memory classes |
+| [Constants and status codes](references/constants/constants-api-index.md) | 1,002 | Enumerations, attributes by interface, event types, status and error codes |
+| [VISA library](references/visa-library/visa-library-base-low-level-api-index.md) | 187 | The low-level API: sessions and configuration, message I/O, memory and registers, events and bus control |
+| [Backends](references/backends/highlevel-implementation-index.md) | 6 | Implementation excerpts for backend discovery, wrapper resolution and opening the VISA library |
 
-Match the resource class, backend and PyVISA version to the installation, and confirm the instrument's address, termination, timeout and transfer settings before applying an example. Hardware behavior depends on the connected instrument and its driver stack.
+The address, termination, timeout and transfer settings in an example depend on the connected instrument, its drivers, the backend and the PyVISA version.
 
 ## Example Queries
 
@@ -322,4 +322,7 @@ Pull requests are accepted from approved contributors. Open an issue that descri
 
 The reference pages are interpreted from the [official documentation](https://pyvisa.readthedocs.io/en/latest/). Report errors by opening an issue.
 
-Licensed under **Apache-2.0**; see [LICENSE](LICENSE). This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.
+PyVISA Agent Skill is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
+Copyright (c) 2026 David Levy (LevyBytes) and the PyVISA Agent Skill contributors. Required notices are in [NOTICE](NOTICE).
+
+This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.
